@@ -10,7 +10,7 @@ Handle process data *outside of a file* by sending the output of a live network 
 - "What's a pipe? No not that kind of pipe... This kind"
 
 That was a direct hint to use the Linux pipe operator `|`.
-
+.
 ## Why a pipe
 Running `nc` alone dumps a huge wall of dummy text. I could save it first (`nc host port > output.txt`), but the challenge asked to avoid files. A pipe feeds the first command's output directly into the next one in memory.
 
