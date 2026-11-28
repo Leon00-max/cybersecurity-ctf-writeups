@@ -30,4 +30,4 @@ echo "70 69 63 6f ..." | xxd -r -p
 
 ## Real-world use
 - **Malware analysis:** attackers hide URLs, IPs and commands as hex or Base64 to dodge simple AV scans.
-- **Web security / traffic analysis:** URLs, cookies and packet captures use hex encoding (e.g. `%20` for a space).
+- **Web security / traffic analysis:** URLs, cookies and packet captures use hex encoding (e.g. `%20` for a space)..
