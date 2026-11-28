@@ -6,7 +6,7 @@
 Understand how a Python program validates a license key, and work out the key it expects.
 
 ## Initial inspection
-Provided file: `keygenme-trial.py`. I searched the source for the important names:
+Provided file: `keygenme-trial.py`. I searched the source for the important names:.
 
 ```bash
 grep -n "username_trial\|key_part\|check_key\|sha256" keygenme-trial.py
