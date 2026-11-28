@@ -3,7 +3,7 @@
 **Category:** Reverse Engineering
 
 ## Goal
-Understand how a Python program validates a license key, and work out the key it expects.
+Understand how a Python program validates a license key, and work out the key it expects..
 
 ## Initial inspection
 Provided file: `keygenme-trial.py`. I searched the source for the important names:.
