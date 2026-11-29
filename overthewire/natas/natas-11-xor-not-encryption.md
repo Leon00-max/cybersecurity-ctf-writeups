@@ -123,11 +123,24 @@ Put the output into the `data` cookie in your browser's dev tools, then reload.
 
 ## 😵 Where I got stuck
 
-> ✍️ **TODO (my own words):** what I tried first, what failed, and what made it click.
+The struggle was the lesson, so I'm keeping it in.
 
-*(Add your real experience here. This section is what makes the writeup yours.)*
+**1. A wall of symbols.** Three functions, a loop, a `%` operator and a `<censored>` key. I read the source twice and still didn't know what I was supposed to do with it.
 
----
+**2. The false hope.** Then I saw `xor_encrypt()` and thought: *XOR is reversible, so I'll just reverse it.* But reversing XOR needs the key, and the key was exactly what I didn't have. I'd understood the concept without noticing that the level hides the one thing the concept requires.
+
+**3. The two halves I couldn't see.** I knew the idea, "XOR the cookie with the known plaintext", but I couldn't see that the plaintext was already in front of me as `$defaultdata`, and that the cookie in my browser was the other half. I was staring at both pieces without realising they were a pair.
+
+**4. The clue I almost missed.** Re-reading the code, I noticed `$_COOKIE["data"]` and knew the cookie had to be part of the puzzle. What I still didn't know was which operation to run, in what order, and what to do with the result.
+
+**5. Going to a sandbox.** So I stopped theorising and opened an online PHP editor ([onlinephp.io](https://onlinephp.io/)). I pasted in the functions, fed in my cookie and watched what came out. That's where the key finally appeared, and where I forged my first working cookie. The sandbox wasn't a shortcut. It was where the theory became something I could touch.
+
+### 💡 What I'd do differently
+- **Look for pairs early.** When a puzzle needs two inputs, the source usually hands you one. Ask: *what do I already know, and what do I still need to fetch?*
+- **Understanding isn't doing.** Knowing that XOR is reversible is different from performing the XOR. Most of the real learning happens in that gap.
+- **Test sooner.** A live editor shows you what the code does faster than staring at it.
+
+Once it worked, the magic disappeared. It was a loop, a key and a mathematical property that cuts both ways. Getting there meant working through a lot of confusion, and I think that is what this level is designed to teach.
 
 ## 🌍 Real-world mirror
 
