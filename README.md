@@ -4,7 +4,7 @@
 ### Hands-on notes on how systems break, and how to fix them
 
 ![OverTheWire](https://img.shields.io/badge/OverTheWire-Natas%20%7C%20Bandit-black?style=for-the-badge)
-![picoCTF](https://img.shields.io/badge/picoCTF-Writeups-blue?style=for-the-badge)
+![picoCTF](https://img.shields.io/badge/picoCTF-Writeups-blue?style=for-the-badge..)
 ![Focus](https://img.shields.io/badge/Focus-Web%20%26%20Linux%20Security-red?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Actively%20Learning-orange?style=for-the-badge)
 
